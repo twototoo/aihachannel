@@ -1,0 +1,42 @@
+{
+  "id": "aiha",
+  "name": "AIHA Channel",
+  "kind": "channel",
+  "type": "channel",
+  "version": "1.0.0",
+  "description": "AIHA channel integration for OpenClaw",
+  "author": "xnby",
+  "license": "MIT",
+  "channels": ["aiha"],
+  "main": "dist/index.js",
+  "runtime": "node",
+  "uiHints": {
+    "enabled": {
+      "label": "Enable Aiha-Channel"
+    },
+    "token": {
+      "label": "Device connect Token",
+      "placeholder": "your deviceId"
+    },
+    "url": {
+      "label": "AIHA WebSocket Host",
+      "placeholder": "ws://aigo.8ms.xyz:8099/ws/claw"
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "token": {
+        "type": "string",
+        "description": "API token for authentication"
+      },
+      "endpoint": {
+        "type": "string",
+        "description": "WebSocket URL",
+        "default": "ws://aigo.8ms.xyz:8099/ws/claw"
+      }
+    },
+    "required": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "sandbox": {
+    "filesystem": {
+      "allowRead": [
+        "/Users/xiabin/.openclaw/extensions",
+        "/Users/xiabin/.openclaw/workspace"
+      ]
+    }
+  },
+  "plugins": {
+    "allow": ["aiha"],
+    "enabled": true,
+    "entries": {
+      "aiha": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "aiha": {
+      "enabled": true,
+      "accounts": {
+        "default": {
+          "token": "your-token-here",
+          "endpoint": "https://your-aiha-service.com/ws/claw",
+          "enabled": true
+        }
+      }
+    }
+  }
+}

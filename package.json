@@ -1,0 +1,43 @@
+{
+  "name": "aiha",
+  "version": "1.0.0",
+  "description": "Custom message channel plugin for OpenClaw",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "oxlint src/",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-channel",
+    "openclaw-plugin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "openclaw": {
+    "extensions": ["./dist/index.js"]
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "peerDependencies": {
+    "openclaw": "^2026.3.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.5.14",
+    "oxlint": "^0.15.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}

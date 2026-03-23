@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(gh repo:*)",
+      "Bash(git clone:*)",
+      "Bash(curl:*)",
+      "Bash(python3 -c \"import json, base64; print\\(base64.b64decode\\(json.loads\\(input\\(\\)\\)[''''content'''']\\).decode\\(\\)\\)\")",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npm add:*)",
+      "Bash(grep:*)",
+      "Bash(npm test:*)",
+      "Bash(node:*)",
+      "Bash(chmod:*)",
+      "Bash(./deploy.sh)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm build:*)",
+      "Skill(update-config)",
+      "Read(//Users/xiabin/**)",
+      "Bash(2)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git branch:*)",
+      "Bash(git --version)"
+    ]
+  }
+}

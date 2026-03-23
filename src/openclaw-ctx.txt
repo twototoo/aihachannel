@@ -1,0 +1,215 @@
+{
+  cfg: {
+    meta: {
+      lastTouchedVersion: '2026.3.13',
+      lastTouchedAt: '2026-03-21T12:03:16.808Z'
+    },
+    wizard: {
+      lastRunAt: '2026-03-04T08:14:41.161Z',
+      lastRunVersion: '2026.3.2',
+      lastRunCommand: 'onboard',
+      lastRunMode: 'local'
+    },
+    models: { mode: 'merge', providers: [Object] },
+    agents: { defaults: [Object] },
+    tools: { profile: 'messaging' },
+    messages: { ackReactionScope: 'group-mentions' },
+    commands: {
+      native: 'auto',
+      nativeSkills: 'auto',
+      restart: true,
+      ownerDisplay: 'raw'
+    },
+    session: { dmScope: 'per-channel-peer' },
+    channels: { aiha: [Object] },
+    gateway: {
+      port: 18789,
+      mode: 'local',
+      bind: 'loopback',
+      auth: [Object],
+      tailscale: [Object],
+      nodes: [Object]
+    },
+    plugins: {
+      enabled: true,
+      allow: [Array],
+      entries: [Object],
+      installs: [Object]
+    }
+  },
+  accountId: 'default',
+  account: {
+    token: 'aiha',
+    endpoint: 'http://localhost:8099/ws/claw',
+    enabled: true
+  },
+  runtime: {
+    log: [Function: log],
+    error: [Function: error],
+    exit: [Function: exit]
+  },
+  abortSignal: AbortSignal { aborted: false },
+  log: {
+    subsystem: 'gateway/channels/aiha',
+    isEnabled: [Function: isEnabled],
+    trace: [Function: trace],
+    debug: [Function: debug],
+    info: [Function: info],
+    warn: [Function: warn],
+    error: [Function: error],
+    fatal: [Function: fatal],
+    raw: [Function: raw],
+    child: [Function: child]
+  },
+  getStatus: [Function: getStatus],
+  setStatus: [Function: setStatus],
+  channelRuntime: {
+    text: {
+      chunkByNewline: [Function: chunkByNewline],
+      chunkMarkdownText: [Function: chunkMarkdownText],
+      chunkMarkdownTextWithMode: [Function: chunkMarkdownTextWithMode],
+      chunkText: [Function: chunkText],
+      chunkTextWithMode: [Function: chunkTextWithMode],
+      resolveChunkMode: [Function: resolveChunkMode],
+      resolveTextChunkLimit: [Function: resolveTextChunkLimit],
+      hasControlCommand: [Function: hasControlCommand],
+      resolveMarkdownTableMode: [Function: resolveMarkdownTableMode],
+      convertMarkdownTables: [Function: convertMarkdownTables]
+    },
+    reply: {
+      dispatchReplyWithBufferedBlockDispatcher: [AsyncFunction: dispatchReplyWithBufferedBlockDispatcher],
+      createReplyDispatcherWithTyping: [Function: createReplyDispatcherWithTyping],
+      resolveEffectiveMessagesConfig: [Function: resolveEffectiveMessagesConfig],
+      resolveHumanDelayConfig: [Function: resolveHumanDelayConfig],
+      dispatchReplyFromConfig: [AsyncFunction: dispatchReplyFromConfig],
+      withReplyDispatcher: [AsyncFunction: withReplyDispatcher],
+      finalizeInboundContext: [Function: finalizeInboundContext],
+      formatAgentEnvelope: [Function: formatAgentEnvelope],
+      formatInboundEnvelope: [Function: formatInboundEnvelope],
+      resolveEnvelopeFormatOptions: [Function: resolveEnvelopeFormatOptions]
+    },
+    routing: {
+      buildAgentSessionKey: [Function: buildAgentSessionKey],
+      resolveAgentRoute: [Function: resolveAgentRoute]
+    },
+    pairing: {
+      buildPairingReply: [Function: buildPairingReply],
+      readAllowFromStore: [Function: readAllowFromStore],
+      upsertPairingRequest: [Function: upsertPairingRequest]
+    },
+    media: {
+      fetchRemoteMedia: [AsyncFunction: fetchRemoteMedia],
+      saveMediaBuffer: [AsyncFunction: saveMediaBuffer]
+    },
+    activity: {
+      record: [Function: recordChannelActivity],
+      get: [Function: getChannelActivity]
+    },
+    session: {
+      resolveStorePath: [Function: resolveStorePath],
+      readSessionUpdatedAt: [Function: readSessionUpdatedAt],
+      recordSessionMetaFromInbound: [AsyncFunction: recordSessionMetaFromInbound],
+      recordInboundSession: [AsyncFunction: recordInboundSession],
+      updateLastRoute: [AsyncFunction: updateLastRoute]
+    },
+    mentions: {
+      buildMentionRegexes: [Function: buildMentionRegexes],
+      matchesMentionPatterns: [Function: matchesMentionPatterns],
+      matchesMentionWithExplicit: [Function: matchesMentionWithExplicit]
+    },
+    reactions: {
+      shouldAckReaction: [Function: shouldAckReaction],
+      removeAckReactionAfterReply: [Function: removeAckReactionAfterReply]
+    },
+    groups: {
+      resolveGroupPolicy: [Function: resolveChannelGroupPolicy],
+      resolveRequireMention: [Function: resolveChannelGroupRequireMention]
+    },
+    debounce: {
+      createInboundDebouncer: [Function: createInboundDebouncer],
+      resolveInboundDebounceMs: [Function: resolveInboundDebounceMs]
+    },
+    commands: {
+      resolveCommandAuthorizedFromAuthorizers: [Function: resolveCommandAuthorizedFromAuthorizers],
+      isControlCommandMessage: [Function: isControlCommandMessage],
+      shouldComputeCommandAuthorized: [Function: shouldComputeCommandAuthorized],
+      shouldHandleTextCommands: [Function: shouldHandleTextCommands]
+    },
+    discord: {
+      messageActions: [Object],
+      auditChannelPermissions: [AsyncFunction: auditDiscordChannelPermissions],
+      listDirectoryGroupsLive: [AsyncFunction: listDiscordDirectoryGroupsLive],
+      listDirectoryPeersLive: [AsyncFunction: listDiscordDirectoryPeersLive],
+      probeDiscord: [AsyncFunction: probeDiscord],
+      resolveChannelAllowlist: [AsyncFunction: resolveDiscordChannelAllowlist],
+      resolveUserAllowlist: [AsyncFunction: resolveDiscordUserAllowlist],
+      sendMessageDiscord: [AsyncFunction: sendMessageDiscord],
+      sendPollDiscord: [AsyncFunction: sendPollDiscord],
+      monitorDiscordProvider: [AsyncFunction: monitorDiscordProvider]
+    },
+    slack: {
+      listDirectoryGroupsLive: [AsyncFunction: listSlackDirectoryGroupsLive],
+      listDirectoryPeersLive: [AsyncFunction: listSlackDirectoryPeersLive],
+      probeSlack: [AsyncFunction: probeSlack],
+      resolveChannelAllowlist: [AsyncFunction: resolveSlackChannelAllowlist],
+      resolveUserAllowlist: [AsyncFunction: resolveSlackUserAllowlist],
+      sendMessageSlack: [AsyncFunction: sendMessageSlack],
+      monitorSlackProvider: [AsyncFunction: monitorSlackProvider],
+      handleSlackAction: [AsyncFunction: handleSlackAction]
+    },
+    telegram: {
+      auditGroupMembership: [AsyncFunction: auditTelegramGroupMembership],
+      collectUnmentionedGroupIds: [Function: collectTelegramUnmentionedGroupIds],
+      probeTelegram: [AsyncFunction: probeTelegram],
+      resolveTelegramToken: [Function: resolveTelegramToken],
+      sendMessageTelegram: [AsyncFunction: sendMessageTelegram],
+      sendPollTelegram: [AsyncFunction: sendPollTelegram],
+      monitorTelegramProvider: [AsyncFunction: monitorTelegramProvider],
+      messageActions: [Object]
+    },
+    signal: {
+      probeSignal: [AsyncFunction: probeSignal],
+      sendMessageSignal: [AsyncFunction: sendMessageSignal],
+      monitorSignalProvider: [AsyncFunction: monitorSignalProvider],
+      messageActions: [Object]
+    },
+    imessage: {
+      monitorIMessageProvider: [AsyncFunction: monitorIMessageProvider],
+      probeIMessage: [AsyncFunction: probeIMessage],
+      sendMessageIMessage: [AsyncFunction: sendMessageIMessage]
+    },
+    whatsapp: {
+      getActiveWebListener: [Function: getActiveWebListener],
+      getWebAuthAgeMs: [Function: getWebAuthAgeMs],
+      logoutWeb: [AsyncFunction: logoutWeb],
+      logWebSelfId: [Function: logWebSelfId],
+      readWebSelfId: [Function: readWebSelfId],
+      webAuthExists: [AsyncFunction: webAuthExists],
+      sendMessageWhatsApp: [AsyncFunction: sendMessageWhatsAppLazy],
+      sendPollWhatsApp: [AsyncFunction: sendPollWhatsAppLazy],
+      loginWeb: [AsyncFunction: loginWebLazy],
+      startWebLoginWithQr: [AsyncFunction: startWebLoginWithQrLazy],
+      waitForWebLogin: [AsyncFunction: waitForWebLoginLazy],
+      monitorWebChannel: [AsyncFunction: monitorWebChannelLazy],
+      handleWhatsAppAction: [AsyncFunction: handleWhatsAppActionLazy],
+      createLoginTool: [Function: createWhatsAppLoginTool]
+    },
+    line: {
+      listLineAccountIds: [Function: listLineAccountIds],
+      resolveDefaultLineAccountId: [Function: resolveDefaultLineAccountId],
+      resolveLineAccount: [Function: resolveLineAccount],
+      normalizeAccountId: [Function: normalizeAccountId$1],
+      probeLineBot: [AsyncFunction: probeLineBot],
+      sendMessageLine: [AsyncFunction: sendMessageLine],
+      pushMessageLine: [AsyncFunction: pushMessageLine],
+      pushMessagesLine: [AsyncFunction: pushMessagesLine],
+      pushFlexMessage: [AsyncFunction: pushFlexMessage],
+      pushTemplateMessage: [AsyncFunction: pushTemplateMessage],
+      pushLocationMessage: [AsyncFunction: pushLocationMessage],
+      pushTextMessageWithQuickReplies: [AsyncFunction: pushTextMessageWithQuickReplies],
+      createQuickReplyItems: [Function: createQuickReplyItems],
+      buildTemplateMessageFromPayload: [Function: buildTemplateMessageFromPayload],
+      monitorLineProvider: [AsyncFunction: monitorLineProvider]
+    }
+  }
+}
